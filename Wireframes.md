@@ -1,19 +1,19 @@
 # These are our guides for designing each part of our app. 
 
 ## Home (Landing) Page
-![home or landing page](https://imgur.com/i8iu3oS)
+![home or landing page](https://i.imgur.com/i8iu3oS.png)
 
 ## Home Page with Sign In Modal
-![sign in modal](https://imgur.com/vl8vOO2)
+![sign in modal](https://i.imgur.com/vl8vOO2.png)
 
 ## Home Page with Rules Modal
-![rules modal](https://imgur.com/ay99hEV)
+![rules modal](https://i.imgur.com/ay99hEV.png)
 
 ## Home Page with Leader-board Modal
-![leader-board modal](https://imgur.com/Ty25MVp)
+![leader-board modal](https://i.imgur.com/Ty25MVp.png)
 
 ## Game Page
-![game page](https://imgur.com/xuKdLvZ)
+![game page](https://i.imgur.com/xuKdLvZ.png)
 
 ## Team (About) Page
-![team or about page](https://imgur.com/TNoKt4V)
+![team or about page](https://i.imgur.com/TNoKt4V.png)
