@@ -1,5 +1,3 @@
-# These are our guides for designing each part of our app. 
-
 ## Home (Landing) Page
 ![home or landing page](https://i.imgur.com/i8iu3oS.png)
 
